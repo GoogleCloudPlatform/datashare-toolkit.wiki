@@ -1,1 +1,1 @@
-Welcome to the datashare-toolkit wiki!
+Welcome to the Datashare Toolkit wiki!
